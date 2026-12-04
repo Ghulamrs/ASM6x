@@ -1,18 +1,19 @@
-©2026 G. R. Akhtar - asm6x 1.6, a TMS320C6000 assembler writing TI ELF
-Release seal, version 1.6, sealed 03-12-2026
+©2026 G. R. Akhtar - asm6x 1.7, a TMS320C6000 assembler writing TI ELF
+Release seal, version 1.7, sealed 04-12-2026
 Written by tools/seal; check it with `tools/seal check`.
-CRC32  size  file - 11 files, seal FE1CB227
+CRC32  size  file - 12 files, seal 96513E06
 ------------------------------------------------------------------
-3973B208     12145  src/asm.h
-5C3EC9A0      3598  src/assembler.cpp
-89811F52     56636  src/c6x.cpp
-301D73AE     31814  src/compact.cpp
+26BA1BEE     11146  src/Macros.h
+E024C423     12354  src/asm.h
+FF33105C      4156  src/assembler.cpp
+603FAAD9     57544  src/c6x.cpp
+78FC948A     31832  src/compact.cpp
 45D39E00      7063  src/dwarf.cpp
 BDAF3B93     14713  src/elf.cpp
 8AE348CE      8394  src/expr.cpp
 5E7CBD4A     20679  src/forms.h
 A9FE3900      6737  src/lexer.cpp
-A7C9D6F8      5618  src/main.cpp
+F1E9AEC9      5618  src/main.cpp
 934E4E6C     12581  src/unit.cpp
 ------------------------------------------------------------------
-Sealed on 03-12-2026
+Sealed on 04-12-2026
